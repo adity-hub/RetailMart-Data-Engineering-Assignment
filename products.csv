@@ -1,0 +1,16 @@
+product_id,product_name,category,price
+201,Laptop,Electronics,500
+202,Mouse,Electronics,500
+203,Keyboard,Electronics,500
+204,Chair,Furniture,800
+205,Desk,Furniture,500
+206,Monitor,Electronics,1200
+207,Printer,Electronics,700
+208,Table,Furniture,1500
+209,Lamp,Furniture,300
+210,Router,Electronics,1000
+211,SSD,Electronics,2000
+212,Headphones,Electronics,1500
+213,Webcam,Electronics,900
+214,Speaker,Electronics,1300
+215,Notebook,Stationery,100

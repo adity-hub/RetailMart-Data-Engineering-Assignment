@@ -1,0 +1,16 @@
+store_id,store_name,city,region
+101,RetailMart Jaipur,Jaipur,North
+102,RetailMart Delhi,Delhi,North
+103,RetailMart Mumbai,Mumbai,West
+104,RetailMart Pune,Pune,West
+105,RetailMart Bangalore,Bangalore,South
+106,RetailMart Chennai,Chennai,South
+107,RetailMart Hyderabad,Hyderabad,South
+108,RetailMart Kolkata,Kolkata,East
+109,RetailMart Ahmedabad,Ahmedabad,West
+110,RetailMart Lucknow,Lucknow,North
+111,RetailMart Indore,Indore,Central
+112,RetailMart Bhopal,Bhopal,Central
+113,RetailMart Kochi,Kochi,South
+114,RetailMart Surat,Surat,West
+115,RetailMart Patna,Patna,East
